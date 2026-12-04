@@ -3,9 +3,7 @@
     name: cricarena-api
 
   mongodb:
-    uri: mongodb+srv://gopinathbb18_db_user:PLgsolrxlhGgisJl@cricarena.m3boube.mongodb.net/
-
-    database: CricArenaDB
+    uri: ${MONGODB_URI}
 
   data:
     mongodb:
@@ -20,8 +18,8 @@ aws:
   s3:
     bucket-name: cricarena
     region: ap-southeast-2
-    access-key: AKIA2HFOO4FQ4D4Q36FQ
-    secret-key: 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
+    access-key: ${AWS_S3_ACCESS_KEY}
+    secret-key: ${AWS_S3_SECRET_KEY}
 
 springdoc:
   api-docs:
