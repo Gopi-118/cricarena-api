@@ -1,0 +1,8 @@
+.git
+.idea
+.run
+.mvn
+target
+*.iml
+.env
+.env.*

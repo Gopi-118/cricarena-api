@@ -1,3 +1,33 @@
-spring:
+﻿spring:
   application:
     name: cricarena-api
+
+  mongodb:
+    uri: mongodb+srv://gopinathbb18_db_user:PLgsolrxlhGgisJl@cricarena.m3boube.mongodb.net/
+
+    database: CricArenaDB
+
+  data:
+    mongodb:
+      auto-index-creation: true
+
+  servlet:
+    multipart:
+      max-file-size: 5MB
+      max-request-size: 6MB
+
+aws:
+  s3:
+    bucket-name: cricarena
+    region: ap-southeast-2
+    access-key: AKIA2HFOO4FQ4D4Q36FQ
+    secret-key: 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
+
+springdoc:
+  api-docs:
+    path: /api-docs
+  swagger-ui:
+    path: /swagger-ui.html
+    operations-sorter: method
+    tags-sorter: alpha
+    display-request-duration: true
